@@ -2,6 +2,8 @@
 
 ### 💻 MERN Stack Developer | Full Stack Web Developer
 
+![Profile Views](https://komarev.com/ghpvc/?username=officialashwani1411&label=Profile+Views&style=flat-square&color=0e75b6)
+
 I'm a passionate **Full Stack Developer** who loves building modern, scalable, responsive, and user-friendly web applications. I specialize in the MERN Stack and enjoy transforming ideas into real-world digital solutions.
 
 - 🔭 Currently working on Full Stack Web Development.
